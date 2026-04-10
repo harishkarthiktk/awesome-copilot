@@ -131,10 +131,87 @@ Create the `.excalidraw` file with appropriate elements:
 - **Size**: `width`, `height`
 - **Style**: `strokeColor`, `backgroundColor`, `fillStyle`
 - **Font**: `fontFamily: 5` (Excalifont - **required for all text elements**)
-- **Text**: Embedded text for labels
-- **Connections**: `points` array for arrows
+- **Connections**: `points` array for arrows, `startBinding`/`endBinding` for shape connections
 
 **Important**: All text elements must use `fontFamily: 5` (Excalifont) for consistent visual appearance.
+
+### CRITICAL: Text Binding Pattern
+
+Excalidraw does NOT support text properties (`text`, `fontSize`, `textAlign`, `verticalAlign`) directly on shape elements (rectangle, ellipse, diamond). Placing these properties on a shape will result in invisible text.
+
+**Correct pattern** - always use two elements:
+
+1. **Shape element** with `boundElements` referencing the text:
+   ```json
+   {
+     "id": "step1",
+     "type": "rectangle",
+     "boundElements": [{ "id": "step1-text", "type": "text" }]
+   }
+   ```
+
+2. **Text element** with `containerId` pointing back to the shape:
+   ```json
+   {
+     "id": "step1-text",
+     "type": "text",
+     "text": "Step 1",
+     "fontSize": 20,
+     "fontFamily": 5,
+     "textAlign": "center",
+     "verticalAlign": "middle",
+     "containerId": "step1",
+     "originalText": "Step 1",
+     "autoResize": true,
+     "lineHeight": 1.25
+   }
+   ```
+
+### CRITICAL: Arrow Binding Pattern
+
+Arrows must be bound to their source and target shapes for proper interactive behavior (dragging a shape moves connected arrows).
+
+**Arrow element** - set `startBinding` and `endBinding`:
+```json
+{
+  "id": "arrow1",
+  "type": "arrow",
+  "startBinding": { "elementId": "step1", "focus": 0, "gap": 1, "fixedPoint": null },
+  "endBinding": { "elementId": "step2", "focus": 0, "gap": 1, "fixedPoint": null }
+}
+```
+
+**Both shapes** must list the arrow in their `boundElements`:
+```json
+{
+  "id": "step1",
+  "boundElements": [
+    { "id": "step1-text", "type": "text" },
+    { "id": "arrow1", "type": "arrow" }
+  ]
+}
+```
+
+### Arrow Labels
+
+Arrow labels also use the bound text pattern:
+```json
+{
+  "id": "arrow1",
+  "type": "arrow",
+  "boundElements": [{ "id": "arrow1-label", "type": "text" }]
+}
+```
+```json
+{
+  "id": "arrow1-label",
+  "type": "text",
+  "text": "label text",
+  "containerId": "arrow1",
+  "originalText": "label text",
+  "autoResize": true
+}
+```
 
 ### Step 5: Format the Output
 
@@ -296,6 +373,11 @@ Before delivering the diagram:
 - [ ] Coordinates prevent overlapping
 - [ ] Text is readable (font size 16+)
 - [ ] **All text elements use `fontFamily: 5` (Excalifont)**
+- [ ] **Text on shapes uses bound text pattern** (separate text element with `containerId`, NOT text props on the shape)
+- [ ] **Arrows have `startBinding`/`endBinding`** pointing to connected shapes
+- [ ] **Connected shapes list arrows in `boundElements`** (bidirectional reference)
+- [ ] **Arrow labels use bound text pattern** (text element with `containerId` pointing to arrow)
+- [ ] All text elements include `containerId`, `originalText`, `autoResize`, `lineHeight`
 - [ ] Arrows connect logically
 - [ ] Colors follow consistent scheme
 - [ ] File is valid JSON

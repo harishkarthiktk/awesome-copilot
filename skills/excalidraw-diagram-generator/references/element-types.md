@@ -6,12 +6,12 @@ Detailed specifications for each Excalidraw element type with visual examples an
 
 | Type | Visual | Primary Use | Text Support |
 |------|--------|-------------|--------------|
-| `rectangle` | □ | Boxes, containers, process steps | ✅ Yes |
-| `ellipse` | ○ | Emphasis, terminals, states | ✅ Yes |
-| `diamond` | ◇ | Decision points, choices | ✅ Yes |
-| `arrow` | → | Directional flow, relationships | ❌ No (use separate text) |
-| `line` | — | Connections, dividers | ❌ No |
-| `text` | A | Labels, annotations, titles | ✅ (Its purpose) |
+| `rectangle` | [] | Boxes, containers, process steps | Via bound text element |
+| `ellipse` | () | Emphasis, terminals, states | Via bound text element |
+| `diamond` | <> | Decision points, choices | Via bound text element |
+| `arrow` | -> | Directional flow, relationships | Via bound text element (label) |
+| `line` | -- | Connections, dividers | No |
+| `text` | A | Labels, annotations, titles | (Its purpose) |
 
 ---
 
@@ -25,10 +25,9 @@ Detailed specifications for each Excalidraw element type with visual examples an
 {
   type: "rectangle",
   roundness: { type: 3 },  // Rounded corners
-  text: "Step Name",       // Optional embedded text
-  fontSize: 20,
-  textAlign: "center",
-  verticalAlign: "middle"
+  boundElements: [          // Must reference bound text
+    { id: "rect-text", type: "text" }
+  ]
 }
 ```
 
@@ -52,19 +51,38 @@ Detailed specifications for each Excalidraw element type with visual examples an
 ### Example
 
 ```json
-{
-  "type": "rectangle",
-  "x": 100,
-  "y": 100,
-  "width": 200,
-  "height": 80,
-  "backgroundColor": "#b2f2bb",
-  "text": "Validate Input",
-  "fontSize": 20,
-  "textAlign": "center",
-  "verticalAlign": "middle",
-  "roundness": { "type": 3 }
-}
+[
+  {
+    "id": "rect1",
+    "type": "rectangle",
+    "x": 100,
+    "y": 100,
+    "width": 200,
+    "height": 80,
+    "backgroundColor": "#b2f2bb",
+    "roundness": { "type": 3 },
+    "boundElements": [
+      { "id": "rect1-text", "type": "text" }
+    ]
+  },
+  {
+    "id": "rect1-text",
+    "type": "text",
+    "x": 100,
+    "y": 100,
+    "width": 200,
+    "height": 25,
+    "text": "Validate Input",
+    "fontSize": 20,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "rect1",
+    "originalText": "Validate Input",
+    "autoResize": true,
+    "lineHeight": 1.25
+  }
+]
 ```
 
 ---
@@ -78,10 +96,9 @@ Detailed specifications for each Excalidraw element type with visual examples an
 ```typescript
 {
   type: "ellipse",
-  text: "Start",
-  fontSize: 18,
-  textAlign: "center",
-  verticalAlign: "middle"
+  boundElements: [
+    { id: "ellipse-text", type: "text" }
+  ]
 }
 ```
 
@@ -107,18 +124,37 @@ For circular shapes, use `width === height`:
 ### Example
 
 ```json
-{
-  "type": "ellipse",
-  "x": 100,
-  "y": 100,
-  "width": 120,
-  "height": 120,
-  "backgroundColor": "#d0f0c0",
-  "text": "Start",
-  "fontSize": 18,
-  "textAlign": "center",
-  "verticalAlign": "middle"
-}
+[
+  {
+    "id": "ellipse1",
+    "type": "ellipse",
+    "x": 100,
+    "y": 100,
+    "width": 120,
+    "height": 120,
+    "backgroundColor": "#d0f0c0",
+    "boundElements": [
+      { "id": "ellipse1-text", "type": "text" }
+    ]
+  },
+  {
+    "id": "ellipse1-text",
+    "type": "text",
+    "x": 100,
+    "y": 100,
+    "width": 120,
+    "height": 25,
+    "text": "Start",
+    "fontSize": 18,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "ellipse1",
+    "originalText": "Start",
+    "autoResize": true,
+    "lineHeight": 1.25
+  }
+]
 ```
 
 ---
@@ -132,10 +168,9 @@ For circular shapes, use `width === height`:
 ```typescript
 {
   type: "diamond",
-  text: "Valid?",
-  fontSize: 18,
-  textAlign: "center",
-  verticalAlign": "middle"
+  boundElements: [
+    { id: "diamond-text", type: "text" }
+  ]
 }
 ```
 
@@ -160,18 +195,37 @@ Diamonds need more space than rectangles for the same text:
 ### Example
 
 ```json
-{
-  "type": "diamond",
-  "x": 100,
-  "y": 100,
-  "width": 150,
-  "height": 150,
-  "backgroundColor": "#ffe4a3",
-  "text": "Valid?",
-  "fontSize": 18,
-  "textAlign": "center",
-  "verticalAlign": "middle"
-}
+[
+  {
+    "id": "diamond1",
+    "type": "diamond",
+    "x": 100,
+    "y": 100,
+    "width": 150,
+    "height": 150,
+    "backgroundColor": "#ffe4a3",
+    "boundElements": [
+      { "id": "diamond1-text", "type": "text" }
+    ]
+  },
+  {
+    "id": "diamond1-text",
+    "type": "text",
+    "x": 100,
+    "y": 100,
+    "width": 150,
+    "height": 25,
+    "text": "Valid?",
+    "fontSize": 18,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "diamond1",
+    "originalText": "Valid?",
+    "autoResize": true,
+    "lineHeight": 1.25
+  }
+]
 ```
 
 ---
@@ -187,8 +241,11 @@ Diamonds need more space than rectangles for the same text:
   type: "arrow",
   points: [[0, 0], [endX, endY]],  // Relative coordinates
   roundness: { type: 2 },          // Curved
-  startBinding: null,              // Or { elementId, focus, gap }
-  endBinding: null
+  startBinding: { elementId, focus, gap, fixedPoint },
+  endBinding: { elementId, focus, gap, fixedPoint },
+  boundElements: [                  // For arrow label
+    { id: "arrow-label", type: "text" }
+  ]
 }
 ```
 
@@ -239,25 +296,88 @@ Diamonds need more space than rectangles for the same text:
 | **Important** | `"solid"` | 3-4 | Emphasized flow |
 | **Dotted** | `"dotted"` | 2 | Indirect relationships |
 
-### Adding Arrow Labels
+### Arrow with Bindings and Label
 
-Use separate text elements positioned near arrow midpoint:
+When connecting two shapes, the arrow must reference both shapes, and both shapes must reference the arrow:
 
 ```json
 [
   {
-    "type": "arrow",
-    "id": "arrow1",
+    "id": "box1",
+    "type": "rectangle",
     "x": 100,
-    "y": 150,
-    "points": [[0, 0], [200, 0]]
+    "y": 130,
+    "width": 150,
+    "height": 80,
+    "boundElements": [
+      { "id": "box1-text", "type": "text" },
+      { "id": "arrow1", "type": "arrow" }
+    ]
   },
   {
+    "id": "box1-text",
     "type": "text",
-    "x": 180,      // Near midpoint
-    "y": 130,      // Above arrow
+    "text": "Step 1",
+    "fontSize": 20,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "box1",
+    "originalText": "Step 1",
+    "autoResize": true,
+    "lineHeight": 1.25
+  },
+  {
+    "id": "arrow1",
+    "type": "arrow",
+    "x": 250,
+    "y": 170,
+    "width": 100,
+    "height": 0,
+    "points": [[0, 0], [100, 0]],
+    "startBinding": { "elementId": "box1", "focus": 0, "gap": 1, "fixedPoint": null },
+    "endBinding": { "elementId": "box2", "focus": 0, "gap": 1, "fixedPoint": null },
+    "boundElements": [
+      { "id": "arrow1-label", "type": "text" }
+    ]
+  },
+  {
+    "id": "arrow1-label",
+    "type": "text",
     "text": "sends",
-    "fontSize": 14
+    "fontSize": 14,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "arrow1",
+    "originalText": "sends",
+    "autoResize": true,
+    "lineHeight": 1.25
+  },
+  {
+    "id": "box2",
+    "type": "rectangle",
+    "x": 350,
+    "y": 130,
+    "width": 150,
+    "height": 80,
+    "boundElements": [
+      { "id": "box2-text", "type": "text" },
+      { "id": "arrow1", "type": "arrow" }
+    ]
+  },
+  {
+    "id": "box2-text",
+    "type": "text",
+    "text": "Step 2",
+    "fontSize": 20,
+    "fontFamily": 5,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "box2",
+    "originalText": "Step 2",
+    "autoResize": true,
+    "lineHeight": 1.25
   }
 ]
 ```
@@ -315,9 +435,13 @@ Use separate text elements positioned near arrow midpoint:
   type: "text",
   text: "Label text",
   fontSize: 20,
-  fontFamily: 1,        // 1=Virgil, 2=Helvetica, 3=Cascadia
+  fontFamily: 5,          // 5=Excalifont (preferred), 1=Virgil, 2=Helvetica, 3=Cascadia
   textAlign: "left",
-  verticalAlign: "top"
+  verticalAlign: "top",
+  containerId: null,      // null for standalone, shape/arrow ID for bound text
+  originalText: "Label text",
+  autoResize: true,
+  lineHeight: 1.25
 }
 ```
 
@@ -338,11 +462,11 @@ Use separate text elements positioned near arrow midpoint:
 const width = text.length * fontSize * 0.6;
 
 // Approximate height (single line)
-const height = fontSize * 1.2;
+const height = fontSize * 1.25;
 
 // Multi-line
 const lines = text.split('\n').length;
-const height = fontSize * 1.2 * lines;
+const height = fontSize * 1.25 * lines;
 ```
 
 ### Text Positioning
@@ -350,10 +474,10 @@ const height = fontSize * 1.2 * lines;
 | Position | textAlign | verticalAlign | Use Case |
 |----------|-----------|---------------|----------|
 | **Top-left** | `"left"` | `"top"` | Default labels |
-| **Centered** | `"center"` | `"middle"` | Titles |
+| **Centered** | `"center"` | `"middle"` | Bound text in shapes |
 | **Bottom-right** | `"right"` | `"bottom"` | Footnotes |
 
-### Example: Title
+### Example: Standalone Title
 
 ```json
 {
@@ -364,9 +488,13 @@ const height = fontSize * 1.2 * lines;
   "height": 40,
   "text": "System Architecture",
   "fontSize": 32,
-  "fontFamily": 2,
+  "fontFamily": 5,
   "textAlign": "center",
-  "verticalAlign": "top"
+  "verticalAlign": "top",
+  "containerId": null,
+  "originalText": "System Architecture",
+  "autoResize": true,
+  "lineHeight": 1.25
 }
 ```
 
@@ -381,9 +509,13 @@ const height = fontSize * 1.2 * lines;
   "height": 20,
   "text": "User input",
   "fontSize": 14,
-  "fontFamily": 1,
+  "fontFamily": 5,
   "textAlign": "left",
-  "verticalAlign": "top"
+  "verticalAlign": "top",
+  "containerId": null,
+  "originalText": "User input",
+  "autoResize": true,
+  "lineHeight": 1.25
 }
 ```
 
@@ -402,9 +534,20 @@ const height = fontSize * 1.2 * lines;
     "y": 100,
     "width": 200,
     "height": 100,
+    "boundElements": [
+      { "id": "box1-text", "type": "text" }
+    ]
+  },
+  {
+    "type": "text",
+    "id": "box1-text",
     "text": "Component",
     "textAlign": "center",
-    "verticalAlign": "middle"
+    "verticalAlign": "middle",
+    "containerId": "box1",
+    "originalText": "Component",
+    "autoResize": true,
+    "lineHeight": 1.25
   }
 ]
 ```
@@ -420,14 +563,30 @@ const height = fontSize * 1.2 * lines;
     "y": 100,
     "width": 150,
     "height": 80,
-    "text": "Step 1"
+    "boundElements": [
+      { "id": "box1-text", "type": "text" },
+      { "id": "arrow1", "type": "arrow" }
+    ]
+  },
+  {
+    "type": "text",
+    "id": "box1-text",
+    "text": "Step 1",
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "box1",
+    "originalText": "Step 1",
+    "autoResize": true,
+    "lineHeight": 1.25
   },
   {
     "type": "arrow",
     "id": "arrow1",
     "x": 250,
     "y": 140,
-    "points": [[0, 0], [100, 0]]
+    "points": [[0, 0], [100, 0]],
+    "startBinding": { "elementId": "box1", "focus": 0, "gap": 1, "fixedPoint": null },
+    "endBinding": { "elementId": "box2", "focus": 0, "gap": 1, "fixedPoint": null }
   },
   {
     "type": "rectangle",
@@ -436,7 +595,21 @@ const height = fontSize * 1.2 * lines;
     "y": 100,
     "width": 150,
     "height": 80,
-    "text": "Step 2"
+    "boundElements": [
+      { "id": "box2-text", "type": "text" },
+      { "id": "arrow1", "type": "arrow" }
+    ]
+  },
+  {
+    "type": "text",
+    "id": "box2-text",
+    "text": "Step 2",
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "box2",
+    "originalText": "Step 2",
+    "autoResize": true,
+    "lineHeight": 1.25
   }
 ]
 ```
@@ -452,22 +625,45 @@ const height = fontSize * 1.2 * lines;
     "y": 100,
     "width": 140,
     "height": 140,
-    "text": "Valid?"
+    "boundElements": [
+      { "id": "decision-text", "type": "text" },
+      { "id": "yes-arrow", "type": "arrow" }
+    ]
+  },
+  {
+    "type": "text",
+    "id": "decision-text",
+    "text": "Valid?",
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "decision",
+    "originalText": "Valid?",
+    "autoResize": true,
+    "lineHeight": 1.25
   },
   {
     "type": "arrow",
     "id": "yes-arrow",
     "x": 240,
     "y": 170,
-    "points": [[0, 0], [60, 0]]
+    "points": [[0, 0], [60, 0]],
+    "startBinding": { "elementId": "decision", "focus": 0, "gap": 1, "fixedPoint": null },
+    "endBinding": { "elementId": "yes-box", "focus": 0, "gap": 1, "fixedPoint": null },
+    "boundElements": [
+      { "id": "yes-label", "type": "text" }
+    ]
   },
   {
     "type": "text",
     "id": "yes-label",
-    "x": 250,
-    "y": 150,
     "text": "Yes",
-    "fontSize": 14
+    "fontSize": 14,
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "yes-arrow",
+    "originalText": "Yes",
+    "autoResize": true,
+    "lineHeight": 1.25
   },
   {
     "type": "rectangle",
@@ -476,7 +672,21 @@ const height = fontSize * 1.2 * lines;
     "y": 140,
     "width": 120,
     "height": 60,
-    "text": "Process"
+    "boundElements": [
+      { "id": "yes-box-text", "type": "text" },
+      { "id": "yes-arrow", "type": "arrow" }
+    ]
+  },
+  {
+    "type": "text",
+    "id": "yes-box-text",
+    "text": "Process",
+    "textAlign": "center",
+    "verticalAlign": "middle",
+    "containerId": "yes-box",
+    "originalText": "Process",
+    "autoResize": true,
+    "lineHeight": 1.25
   }
 ]
 ```
@@ -487,11 +697,12 @@ const height = fontSize * 1.2 * lines;
 
 | When you need... | Use this element |
 |------------------|------------------|
-| Process box | `rectangle` with text |
-| Decision point | `diamond` with question |
-| Flow direction | `arrow` |
-| Start/End | `ellipse` |
-| Title/Header | `text` (large font) |
-| Annotation | `text` (small font) |
+| Process box | `rectangle` + bound `text` element |
+| Decision point | `diamond` + bound `text` element |
+| Flow direction | `arrow` with `startBinding`/`endBinding` |
+| Start/End | `ellipse` + bound `text` element |
+| Title/Header | standalone `text` (large font) |
+| Annotation | standalone `text` (small font) |
+| Arrow label | `text` with `containerId` pointing to arrow |
 | Non-directional link | `line` |
 | Divider | `line` (horizontal) |

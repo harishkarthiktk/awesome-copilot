@@ -1,7 +1,7 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "source": "https://excalidraw.com",
   "elements": [
     {
       "id": "center",
@@ -21,31 +21,56 @@
       "groupIds": [],
       "frameId": null,
       "index": "a0",
-      "roundness": {
-        "type": 3
-      },
+      "roundness": { "type": 3 },
       "seed": 3333333333,
-      "version": 3,
+      "version": 1,
       "versionNonce": 641024845,
       "isDeleted": false,
       "boundElements": [
-        {
-          "id": "arrow1",
-          "type": "arrow"
-        },
-        {
-          "id": "arrow2",
-          "type": "arrow"
-        }
+        { "id": "center-text", "type": "text" },
+        { "id": "arrow1", "type": "arrow" },
+        { "id": "arrow2", "type": "arrow" }
       ],
+      "updated": 1769755916717,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "center-text",
+      "type": "text",
+      "x": 500,
+      "y": 350,
+      "width": 200,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0V",
+      "roundness": null,
+      "seed": 3333333340,
+      "version": 1,
+      "versionNonce": 641024850,
+      "isDeleted": false,
+      "boundElements": null,
       "updated": 1769755916717,
       "link": null,
       "locked": false,
       "text": "Central Topic",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "center",
+      "originalText": "Central Topic",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "branch1",
@@ -65,35 +90,63 @@
       "groupIds": [],
       "frameId": null,
       "index": "a1",
-      "roundness": {
-        "type": 3
-      },
+      "roundness": { "type": 3 },
       "seed": 3333333334,
-      "version": 2,
+      "version": 1,
       "versionNonce": 2040232045,
       "isDeleted": false,
       "boundElements": [
-        {
-          "id": "arrow1",
-          "type": "arrow"
-        }
+        { "id": "branch1-text", "type": "text" },
+        { "id": "arrow1", "type": "arrow" }
       ],
+      "updated": 1769755912840,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "branch1-text",
+      "type": "text",
+      "x": 250,
+      "y": 150,
+      "width": 150,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a1V",
+      "roundness": null,
+      "seed": 3333333341,
+      "version": 1,
+      "versionNonce": 2040232050,
+      "isDeleted": false,
+      "boundElements": null,
       "updated": 1769755912840,
       "link": null,
       "locked": false,
       "text": "Branch 1",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "branch1",
+      "originalText": "Branch 1",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "arrow1",
       "type": "arrow",
       "x": 600,
       "y": 350,
-      "width": 246.39999389648438,
-      "height": 111.20001220703125,
+      "width": 246.4,
+      "height": 111.2,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -105,37 +158,21 @@
       "groupIds": [],
       "frameId": null,
       "index": "a2",
-      "roundness": {
-        "type": 2
-      },
+      "roundness": { "type": 2 },
       "seed": 3333333335,
-      "version": 23,
+      "version": 1,
       "versionNonce": 308894189,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1769755914127,
       "link": null,
       "locked": false,
       "points": [
-        [
-          0,
-          0
-        ],
-        [
-          -246.39999389648438,
-          -111.20001220703125
-        ]
+        [0, 0],
+        [-246.4, -111.2]
       ],
-      "startBinding": {
-        "elementId": "center",
-        "focus": 0.5255972360761778,
-        "gap": 1
-      },
-      "endBinding": {
-        "elementId": "branch1",
-        "focus": 0.48604063201707415,
-        "gap": 8.79998779296875
-      },
+      "startBinding": { "elementId": "center", "focus": 0.53, "gap": 1, "fixedPoint": null },
+      "endBinding": { "elementId": "branch1", "focus": 0.49, "gap": 9, "fixedPoint": null },
       "lastCommittedPoint": null,
       "startArrowhead": null,
       "endArrowhead": "arrow"
@@ -158,27 +195,55 @@
       "groupIds": [],
       "frameId": null,
       "index": "a3",
-      "roundness": {
-        "type": 3
-      },
+      "roundness": { "type": 3 },
       "seed": 3333333336,
-      "version": 2,
+      "version": 1,
       "versionNonce": 1459929741,
       "isDeleted": false,
       "boundElements": [
-        {
-          "id": "arrow2",
-          "type": "arrow"
-        }
+        { "id": "branch2-text", "type": "text" },
+        { "id": "arrow2", "type": "arrow" }
       ],
+      "updated": 1769755916716,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "branch2-text",
+      "type": "text",
+      "x": 750,
+      "y": 150,
+      "width": 150,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3V",
+      "roundness": null,
+      "seed": 3333333342,
+      "version": 1,
+      "versionNonce": 1459929750,
+      "isDeleted": false,
+      "boundElements": null,
       "updated": 1769755916716,
       "link": null,
       "locked": false,
       "text": "Branch 2",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "branch2",
+      "originalText": "Branch 2",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "arrow2",
@@ -186,7 +251,7 @@
       "x": 600,
       "y": 350,
       "width": 216,
-      "height": 112.80001831054688,
+      "height": 112.8,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -198,37 +263,21 @@
       "groupIds": [],
       "frameId": null,
       "index": "a4",
-      "roundness": {
-        "type": 2
-      },
+      "roundness": { "type": 2 },
       "seed": 3333333337,
-      "version": 41,
+      "version": 1,
       "versionNonce": 1447859213,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1769756030188,
       "link": null,
       "locked": false,
       "points": [
-        [
-          0,
-          0
-        ],
-        [
-          216,
-          -112.80001831054688
-        ]
+        [0, 0],
+        [216, -112.8]
       ],
-      "startBinding": {
-        "elementId": "center",
-        "focus": -0.48913039421990545,
-        "gap": 1
-      },
-      "endBinding": {
-        "elementId": "branch2",
-        "focus": -0.5368418212214556,
-        "gap": 7.199981689453125
-      },
+      "startBinding": { "elementId": "center", "focus": -0.49, "gap": 1, "fixedPoint": null },
+      "endBinding": { "elementId": "branch2", "focus": -0.54, "gap": 7, "fixedPoint": null },
       "lastCommittedPoint": null,
       "startArrowhead": null,
       "endArrowhead": "arrow"
@@ -236,8 +285,6 @@
   ],
   "appState": {
     "gridSize": 20,
-    "gridStep": 5,
-    "gridModeEnabled": false,
     "viewBackgroundColor": "#ffffff"
   },
   "files": {}

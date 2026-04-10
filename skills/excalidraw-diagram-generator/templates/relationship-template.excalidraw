@@ -21,10 +21,49 @@
       "groupIds": [],
       "frameId": null,
       "index": "a0",
-      "roundness": { "type": 3 },
+      "roundness": {
+        "type": 3
+      },
       "seed": 1111111111,
       "version": 1,
       "versionNonce": 2222222222,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "entity1-text",
+          "type": "text"
+        },
+        {
+          "id": "relationship",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1706659200000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "entity1-text",
+      "type": "text",
+      "x": 300,
+      "y": 300,
+      "width": 180,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0V",
+      "roundness": null,
+      "seed": 1111111120,
+      "version": 1,
+      "versionNonce": 2222222230,
       "isDeleted": false,
       "boundElements": null,
       "updated": 1706659200000,
@@ -32,9 +71,13 @@
       "locked": false,
       "text": "Entity A",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "entity1",
+      "originalText": "Entity A",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity2",
@@ -54,10 +97,49 @@
       "groupIds": [],
       "frameId": null,
       "index": "a1",
-      "roundness": { "type": 3 },
+      "roundness": {
+        "type": 3
+      },
       "seed": 1111111112,
       "version": 1,
       "versionNonce": 2222222223,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "entity2-text",
+          "type": "text"
+        },
+        {
+          "id": "relationship",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1706659200000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "entity2-text",
+      "type": "text",
+      "x": 600,
+      "y": 300,
+      "width": 180,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a1V",
+      "roundness": null,
+      "seed": 1111111121,
+      "version": 1,
+      "versionNonce": 2222222231,
       "isDeleted": false,
       "boundElements": null,
       "updated": 1706659200000,
@@ -65,9 +147,13 @@
       "locked": false,
       "text": "Entity B",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "entity2",
+      "originalText": "Entity B",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "relationship",
@@ -87,21 +173,47 @@
       "groupIds": [],
       "frameId": null,
       "index": "a2",
-      "roundness": { "type": 2 },
+      "roundness": {
+        "type": 2
+      },
       "seed": 1111111113,
       "version": 1,
       "versionNonce": 2222222224,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [
+        {
+          "id": "label",
+          "type": "text"
+        }
+      ],
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [120, 0]
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          0
+        ]
       ],
-      "startBinding": null,
-      "endBinding": null
+      "startBinding": {
+        "elementId": "entity1",
+        "focus": 0,
+        "gap": 1,
+        "fixedPoint": null
+      },
+      "endBinding": {
+        "elementId": "entity2",
+        "focus": 0,
+        "gap": 1,
+        "fixedPoint": null
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
     },
     {
       "id": "label",
@@ -132,9 +244,13 @@
       "locked": false,
       "text": "relates to",
       "fontSize": 16,
-      "fontFamily": 1,
-      "textAlign": "left",
-      "verticalAlign": "top"
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "relationship",
+      "originalText": "relates to",
+      "autoResize": true,
+      "lineHeight": 1.25
     }
   ],
   "appState": {

@@ -26,15 +26,49 @@
       "version": 1,
       "versionNonce": 5002002001,
       "isDeleted": false,
+      "boundElements": [
+        { "id": "object-1-text", "type": "text" }
+      ],
+      "updated": 1706659200000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "object-1-text",
+      "type": "text",
+      "x": 150,
+      "y": 100,
+      "width": 120,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0V",
+      "roundness": null,
+      "seed": 4001001020,
+      "version": 1,
+      "versionNonce": 5002002020,
+      "isDeleted": false,
       "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "Client",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "object-1",
+      "originalText": "Client",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "lifeline-1",
@@ -63,10 +97,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [0, 300]
-      ],
+      "points": [[0, 0], [0, 300]],
       "startBinding": null,
       "endBinding": null
     },
@@ -93,15 +124,49 @@
       "version": 1,
       "versionNonce": 5002002003,
       "isDeleted": false,
+      "boundElements": [
+        { "id": "object-2-text", "type": "text" }
+      ],
+      "updated": 1706659200000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "object-2-text",
+      "type": "text",
+      "x": 350,
+      "y": 100,
+      "width": 120,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a2V",
+      "roundness": null,
+      "seed": 4001001021,
+      "version": 1,
+      "versionNonce": 5002002021,
+      "isDeleted": false,
       "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "Server",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "object-2",
+      "originalText": "Server",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "lifeline-2",
@@ -130,10 +195,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [0, 300]
-      ],
+      "points": [[0, 0], [0, 300]],
       "startBinding": null,
       "endBinding": null
     },
@@ -160,15 +222,49 @@
       "version": 1,
       "versionNonce": 5002002005,
       "isDeleted": false,
+      "boundElements": [
+        { "id": "object-3-text", "type": "text" }
+      ],
+      "updated": 1706659200000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "object-3-text",
+      "type": "text",
+      "x": 550,
+      "y": 100,
+      "width": 120,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a4V",
+      "roundness": null,
+      "seed": 4001001022,
+      "version": 1,
+      "versionNonce": 5002002022,
+      "isDeleted": false,
       "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "Database",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "object-3",
+      "originalText": "Database",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "lifeline-3",
@@ -197,10 +293,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [0, 300]
-      ],
+      "points": [[0, 0], [0, 300]],
       "startBinding": null,
       "endBinding": null
     },
@@ -227,16 +320,18 @@
       "version": 1,
       "versionNonce": 5002002007,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [
+        { "id": "message-label-1", "type": "text" }
+      ],
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [200, 0]
-      ],
+      "points": [[0, 0], [200, 0]],
       "startBinding": null,
-      "endBinding": null
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
     },
     {
       "id": "message-label-1",
@@ -255,7 +350,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a7",
+      "index": "a6V",
       "roundness": null,
       "seed": 4001001008,
       "version": 1,
@@ -267,9 +362,13 @@
       "locked": false,
       "text": "1: request()",
       "fontSize": 14,
-      "fontFamily": 1,
-      "textAlign": "left",
-      "verticalAlign": "top"
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "message-1",
+      "originalText": "1: request()",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "activation-1",
@@ -288,7 +387,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a8",
+      "index": "a7",
       "roundness": null,
       "seed": 4001001009,
       "version": 1,
@@ -316,22 +415,24 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a9",
+      "index": "a8",
       "roundness": { "type": 2 },
       "seed": 4001001010,
       "version": 1,
       "versionNonce": 5002002010,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [
+        { "id": "message-label-2", "type": "text" }
+      ],
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [195, 0]
-      ],
+      "points": [[0, 0], [195, 0]],
       "startBinding": null,
-      "endBinding": null
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
     },
     {
       "id": "message-label-2",
@@ -350,7 +451,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a10",
+      "index": "a8V",
       "roundness": null,
       "seed": 4001001011,
       "version": 1,
@@ -362,9 +463,13 @@
       "locked": false,
       "text": "2: query()",
       "fontSize": 14,
-      "fontFamily": 1,
-      "textAlign": "left",
-      "verticalAlign": "top"
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "message-2",
+      "originalText": "2: query()",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "return-message-1",
@@ -383,22 +488,24 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a11",
+      "index": "a9",
       "roundness": { "type": 2 },
       "seed": 4001001012,
       "version": 1,
       "versionNonce": 5002002012,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [
+        { "id": "return-label-1", "type": "text" }
+      ],
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [-195, 0]
-      ],
+      "points": [[0, 0], [-195, 0]],
       "startBinding": null,
-      "endBinding": null
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
     },
     {
       "id": "return-label-1",
@@ -417,7 +524,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a12",
+      "index": "a9V",
       "roundness": null,
       "seed": 4001001013,
       "version": 1,
@@ -429,9 +536,13 @@
       "locked": false,
       "text": "3: result",
       "fontSize": 14,
-      "fontFamily": 1,
-      "textAlign": "left",
-      "verticalAlign": "top"
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "return-message-1",
+      "originalText": "3: result",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "return-message-2",
@@ -450,22 +561,24 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a13",
+      "index": "aA",
       "roundness": { "type": 2 },
       "seed": 4001001014,
       "version": 1,
       "versionNonce": 5002002014,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [
+        { "id": "return-label-2", "type": "text" }
+      ],
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [-200, 0]
-      ],
+      "points": [[0, 0], [-200, 0]],
       "startBinding": null,
-      "endBinding": null
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
     },
     {
       "id": "return-label-2",
@@ -484,7 +597,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a14",
+      "index": "aAV",
       "roundness": null,
       "seed": 4001001015,
       "version": 1,
@@ -496,9 +609,13 @@
       "locked": false,
       "text": "4: response",
       "fontSize": 14,
-      "fontFamily": 1,
-      "textAlign": "left",
-      "verticalAlign": "top"
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "return-message-2",
+      "originalText": "4: response",
+      "autoResize": true,
+      "lineHeight": 1.25
     }
   ],
   "appState": {

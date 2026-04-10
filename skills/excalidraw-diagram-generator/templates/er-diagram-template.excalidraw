@@ -26,7 +26,7 @@
       "version": 1,
       "versionNonce": 6002002001,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1706659200000,
       "link": null,
       "locked": false
@@ -60,9 +60,13 @@
       "locked": false,
       "text": "User",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "User",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity-separator-1",
@@ -91,10 +95,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [180, 0]
-      ],
+      "points": [[0, 0], [180, 0]],
       "startBinding": null,
       "endBinding": null
     },
@@ -127,9 +128,13 @@
       "locked": false,
       "text": "PK: user_id\nname\nemail\ncreated_at",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "PK: user_id\nname\nemail\ncreated_at",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity-2",
@@ -154,7 +159,7 @@
       "version": 1,
       "versionNonce": 6002002005,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1706659200000,
       "link": null,
       "locked": false
@@ -188,9 +193,13 @@
       "locked": false,
       "text": "Order",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Order",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity-separator-2",
@@ -219,10 +228,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [180, 0]
-      ],
+      "points": [[0, 0], [180, 0]],
       "startBinding": null,
       "endBinding": null
     },
@@ -255,9 +261,13 @@
       "locked": false,
       "text": "PK: order_id\nFK: user_id\ntotal_amount\norder_date",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "PK: order_id\nFK: user_id\ntotal_amount\norder_date",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "relationship-line",
@@ -286,10 +296,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [170, 0]
-      ],
+      "points": [[0, 0], [170, 0]],
       "startBinding": null,
       "endBinding": null
     },
@@ -322,9 +329,13 @@
       "locked": false,
       "text": "1",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "1",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "cardinality-2",
@@ -355,9 +366,13 @@
       "locked": false,
       "text": "N",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "N",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "relationship-label",
@@ -388,9 +403,13 @@
       "locked": false,
       "text": "places",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "places",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity-3",
@@ -415,7 +434,7 @@
       "version": 1,
       "versionNonce": 6002002013,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1706659200000,
       "link": null,
       "locked": false
@@ -449,9 +468,13 @@
       "locked": false,
       "text": "Product",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Product",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "entity-separator-3",
@@ -480,10 +503,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [180, 0]
-      ],
+      "points": [[0, 0], [180, 0]],
       "startBinding": null,
       "endBinding": null
     },
@@ -516,9 +536,13 @@
       "locked": false,
       "text": "PK: product_id\nname\nprice",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "PK: product_id\nname\nprice",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "relationship-line-2",
@@ -547,10 +571,7 @@
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [0, 0],
-        [0, 80]
-      ],
+      "points": [[0, 0], [0, 80]],
       "startBinding": null,
       "endBinding": null
     },
@@ -583,9 +604,13 @@
       "locked": false,
       "text": "N",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "N",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "cardinality-4",
@@ -616,9 +641,13 @@
       "locked": false,
       "text": "M",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "M",
+      "autoResize": true,
+      "lineHeight": 1.25
     },
     {
       "id": "relationship-label-2",
@@ -649,9 +678,13 @@
       "locked": false,
       "text": "contains",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "contains",
+      "autoResize": true,
+      "lineHeight": 1.25
     }
   ],
   "appState": {

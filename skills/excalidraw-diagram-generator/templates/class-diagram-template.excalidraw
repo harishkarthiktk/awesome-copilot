@@ -1,7 +1,7 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "source": "https://excalidraw.com",
   "elements": [
     {
       "id": "class-1",
@@ -54,13 +54,13 @@
       "version": 1,
       "versionNonce": 4002002002,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "User",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top",
       "containerId": null,
@@ -91,20 +91,11 @@
       "version": 1,
       "versionNonce": 4002002003,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          200,
-          0
-        ]
-      ],
+      "points": [[0, 0], [200, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -134,19 +125,19 @@
       "version": 1,
       "versionNonce": 4002002004,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "- id: number\n- name: string\n- email: string",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
       "originalText": "- id: number\n- name: string\n- email: string",
       "autoResize": true,
-      "lineHeight": 1.1904761904761905
+      "lineHeight": 1.25
     },
     {
       "id": "separator-2",
@@ -171,20 +162,11 @@
       "version": 1,
       "versionNonce": 4002002005,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          200,
-          0
-        ]
-      ],
+      "points": [[0, 0], [200, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -211,22 +193,22 @@
       "index": "a5",
       "roundness": null,
       "seed": 3001001006,
-      "version": 3,
-      "versionNonce": 1660402375,
+      "version": 1,
+      "versionNonce": 4002002006,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1769755991910,
+      "boundElements": null,
+      "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "+ login(): void\n+ logout(): void\n+ updateProfile(): void",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
       "originalText": "+ login(): void\n+ logout(): void\n+ updateProfile(): void",
       "autoResize": true,
-      "lineHeight": 1.0714285714285714
+      "lineHeight": 1.25
     },
     {
       "id": "class-2",
@@ -279,13 +261,13 @@
       "version": 1,
       "versionNonce": 4002002008,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "AdminUser",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top",
       "containerId": null,
@@ -316,20 +298,11 @@
       "version": 1,
       "versionNonce": 4002002009,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          200,
-          0
-        ]
-      ],
+      "points": [[0, 0], [200, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -359,13 +332,13 @@
       "version": 1,
       "versionNonce": 4002002010,
       "isDeleted": false,
-      "boundElements": [],
+      "boundElements": null,
       "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "- role: string\n- permissions: string[]",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
@@ -393,23 +366,14 @@
       "index": "aA",
       "roundness": null,
       "seed": 3001001011,
-      "version": 2,
-      "versionNonce": 873024679,
+      "version": 1,
+      "versionNonce": 4002002011,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1769755880046,
+      "boundElements": null,
+      "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          200,
-          0
-        ]
-      ],
+      "points": [[0, 0], [200, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -436,22 +400,22 @@
       "index": "aB",
       "roundness": null,
       "seed": 3001001012,
-      "version": 2,
-      "versionNonce": 1702655305,
+      "version": 1,
+      "versionNonce": 4002002012,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1769755880046,
+      "boundElements": null,
+      "updated": 1706659200000,
       "link": null,
       "locked": false,
       "text": "+ manageUsers(): void\n+ assignRole(): void\n+ revokePermission(): void",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
       "originalText": "+ manageUsers(): void\n+ assignRole(): void\n+ revokePermission(): void",
       "autoResize": true,
-      "lineHeight": 1.4285714285714286
+      "lineHeight": 1.25
     },
     {
       "id": "inheritance-line",
@@ -473,23 +437,14 @@
       "index": "aC",
       "roundness": null,
       "seed": 3001001013,
-      "version": 18,
-      "versionNonce": 1139021225,
+      "version": 1,
+      "versionNonce": 4002002013,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1769755989350,
+      "boundElements": null,
+      "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          -100,
-          0
-        ]
-      ],
+      "points": [[0, 0], [-100, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -499,7 +454,7 @@
     {
       "id": "inheritance-triangle",
       "type": "line",
-      "x": 314.1999816894531,
+      "x": 314,
       "y": 181.5,
       "width": 15,
       "height": 15,
@@ -516,31 +471,14 @@
       "index": "aD",
       "roundness": null,
       "seed": 3001001014,
-      "version": 21,
-      "versionNonce": 1468657767,
+      "version": 1,
+      "versionNonce": 4002002014,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1769756005117,
+      "boundElements": null,
+      "updated": 1706659200000,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0,
-          0
-        ],
-        [
-          -15,
-          15
-        ],
-        [
-          0,
-          15
-        ],
-        [
-          0,
-          0
-        ]
-      ],
+      "points": [[0, 0], [-15, 15], [0, 15], [0, 0]],
       "startBinding": null,
       "endBinding": null,
       "lastCommittedPoint": null,
@@ -550,8 +488,6 @@
   ],
   "appState": {
     "gridSize": 20,
-    "gridStep": 5,
-    "gridModeEnabled": false,
     "viewBackgroundColor": "#ffffff"
   },
   "files": {}

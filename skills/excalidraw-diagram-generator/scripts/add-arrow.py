@@ -134,13 +134,17 @@ def create_arrow(
     }
     elements.append(arrow)
     
-    # Optional label
+    # Optional label - bind text to arrow
     if label:
+        label_id = generate_unique_id()
         mid_x = (from_x + to_x) / 2 - (len(label) * 5)
         mid_y = (from_y + to_y) / 2 - 10
-        
+
+        # Add label reference to arrow's boundElements
+        arrow["boundElements"] = [{"id": label_id, "type": "text"}]
+
         label_element = {
-            "id": generate_unique_id(),
+            "id": label_id,
             "type": "text",
             "x": mid_x,
             "y": mid_y,
@@ -162,7 +166,7 @@ def create_arrow(
             "version": 1,
             "versionNonce": 2000000000 + hash(label) % 1000000000,
             "isDeleted": False,
-            "boundElements": [],
+            "boundElements": None,
             "updated": 1738195200000,
             "link": None,
             "locked": False,
@@ -170,8 +174,8 @@ def create_arrow(
             "fontSize": 14,
             "fontFamily": 5,
             "textAlign": "center",
-            "verticalAlign": "top",
-            "containerId": None,
+            "verticalAlign": "middle",
+            "containerId": arrow["id"],
             "originalText": label,
             "autoResize": True,
             "lineHeight": 1.25
